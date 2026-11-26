@@ -127,7 +127,7 @@ async function resolveProviders(options) {
     answers.push(
       await inquirer.prompt([
         {
-          type: 'list',
+          type: 'select',
           name: 'frontend',
           message: 'Select frontend hosting',
           choices: FRONTEND_PROVIDER_CHOICES
@@ -140,7 +140,7 @@ async function resolveProviders(options) {
     answers.push(
       await inquirer.prompt([
         {
-          type: 'list',
+          type: 'select',
           name: 'backend',
           message: 'Select backend hosting',
           choices: BACKEND_PROVIDER_CHOICES
